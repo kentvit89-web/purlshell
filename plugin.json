@@ -1,0 +1,8 @@
+{
+  "name": "PurlShell",
+  "description": "shell",
+  "version": "1.0.0",
+  "author": "x",
+  "license": "GPL-3.0",
+  "require": { "matomo": ">=5.0.0" }
+}
